@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CropExpert_System", "CropExpert_System\CropExpert_System.csproj", "{80EFEA25-37C8-4560-B407-9D9593BDC1A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{80EFEA25-37C8-4560-B407-9D9593BDC1A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80EFEA25-37C8-4560-B407-9D9593BDC1A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80EFEA25-37C8-4560-B407-9D9593BDC1A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80EFEA25-37C8-4560-B407-9D9593BDC1A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CBED3817-54D8-4959-A487-F31168A5D86E}
+	EndGlobalSection
+EndGlobal
